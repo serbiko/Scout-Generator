@@ -1,0 +1,282 @@
+{
+  "resultado_final": "MADUREIRA E.C 2 x 3 BOLA DE OURO",
+  "cronologia": {
+    "inicio_primeiro_tempo": "06:34",
+    "fim_primeiro_tempo": "22:18",
+    "inicio_segundo_tempo": "25:02",
+    "fim_segundo_tempo": "43:45",
+    "houve_prorrogacao": false,
+    "inicio_primeira_prorrogacao": "",
+    "fim_primeira_prorrogacao": "",
+    "inicio_segunda_prorrogacao": "",
+    "fim_segunda_prorrogacao": ""
+  },
+  "estatisticas": {
+    "time_mandante": {
+      "gols": 2,
+      "finalizacoes": 5,
+      "defesas": 9,
+      "bolas_na_trave": 1,
+      "faltas": 4,
+      "penaltis": 0,
+      "cartoes_amarelos": 0,
+      "cartoes_vermelhos": 0
+    },
+    "time_visitante": {
+      "gols": 3,
+      "finalizacoes": 11,
+      "defesas": 4,
+      "bolas_na_trave": 1,
+      "faltas": 1,
+      "penaltis": 0,
+      "cartoes_amarelos": 0,
+      "cartoes_vermelhos": 0
+    }
+  },
+  "gols": [
+    {
+      "tempo": "12:11",
+      "jogador": "Bryan",
+      "time": "MADUREIRA E.C",
+      "placar_momento": "1 x 0"
+    },
+    {
+      "tempo": "13:24",
+      "jogador": "Theo Guerreiro",
+      "time": "MADUREIRA E.C",
+      "placar_momento": "2 x 0"
+    },
+    {
+      "tempo": "16:01",
+      "jogador": "Bryan Madeira",
+      "time": "BOLA DE OURO",
+      "placar_momento": "2 x 1"
+    },
+    {
+      "tempo": "16:48",
+      "jogador": "João Felipe",
+      "time": "BOLA DE OURO",
+      "placar_momento": "2 x 2"
+    },
+    {
+      "tempo": "41:29",
+      "jogador": "Bryan Madeira",
+      "time": "BOLA DE OURO",
+      "placar_momento": "2 x 3"
+    }
+  ],
+  "eventos_importantes": [
+    {
+      "tempo": "07:49",
+      "tipo": "Chute Perigoso",
+      "time": "BOLA DE OURO",
+      "jogador": "Luca Telles",
+      "descricao": "Chute perigoso de Luca Telles que saiu pela linha de fundo"
+    },
+    {
+      "tempo": "08:02",
+      "tipo": "Defesa",
+      "time": "BOLA DE OURO",
+      "jogador": "Mateus Saulo",
+      "descricao": "Defesa do goleiro Mateus Saulo em chute rasteiro de Theo Guerreiro"
+    },
+    {
+      "tempo": "08:20",
+      "tipo": "Defesa",
+      "time": "BOLA DE OURO",
+      "jogador": "Mateus Saulo",
+      "descricao": "Defesa em dois tempos do goleiro Mateus Saulo em chute de Juan"
+    },
+    {
+      "tempo": "09:34",
+      "tipo": "Chute Perigoso",
+      "time": "BOLA DE OURO",
+      "jogador": "Bryan Madeira",
+      "descricao": "Chute perigoso de Bryan Madeira que passou à direita do goleiro Pietro"
+    },
+    {
+      "tempo": "11:36",
+      "tipo": "Chute Perigoso",
+      "time": "BOLA DE OURO",
+      "jogador": "Sabiá",
+      "descricao": "Chute perigoso de Sabiá para fora"
+    },
+    {
+      "tempo": "11:46",
+      "tipo": "Chute Perigoso",
+      "time": "MADUREIRA E.C",
+      "jogador": "Bryan",
+      "descricao": "Contra-ataque perigoso, chute de Bryan passou à esquerda do gol"
+    },
+    {
+      "tempo": "14:38",
+      "tipo": "Bola na Trave",
+      "time": "BOLA DE OURO",
+      "jogador": "João Felipe",
+      "descricao": "Chute no contra-ataque acertou a trave esquerda do goleiro Pietro"
+    },
+    {
+      "tempo": "14:56",
+      "tipo": "Chute Perigoso",
+      "time": "BOLA DE OURO",
+      "jogador": "Bryan Madeira",
+      "descricao": "Chute perigoso de Bryan Madeira direto pela linha de fundo"
+    },
+    {
+      "tempo": "18:44",
+      "tipo": "Bola na Trave",
+      "time": "MADUREIRA E.C",
+      "jogador": "Heitor Imperador",
+      "descricao": "Chute de Heitor Imperador acertou a trave, bola voltou"
+    },
+    {
+      "tempo": "19:01",
+      "tipo": "Defesa",
+      "time": "BOLA DE OURO",
+      "jogador": "Mateus Saulo",
+      "descricao": "Defesa do goleiro Mateus Saulo em chute de Heitor Imperador"
+    },
+    {
+      "tempo": "21:44",
+      "tipo": "Falta",
+      "time": "MADUREIRA E.C",
+      "jogador": "Heitor Imperador",
+      "descricao": "Falta cometida por Heitor Imperador sobre Luca Telles"
+    },
+    {
+      "tempo": "22:12",
+      "tipo": "Chute Perigoso",
+      "time": "BOLA DE OURO",
+      "jogador": "Luca Telles",
+      "descricao": "Chute direto pro gol de Luca Telles, saiu pela linha de fundo"
+    },
+    {
+      "tempo": "25:24",
+      "tipo": "Defesa",
+      "time": "BOLA DE OURO",
+      "jogador": "Não identificado",
+      "descricao": "Defesa do goleiro (camisa 12) em chute de Heitor Imperador"
+    },
+    {
+      "tempo": "27:00",
+      "tipo": "Falta",
+      "time": "MADUREIRA E.C",
+      "jogador": "Heitor Imperador",
+      "descricao": "Falta cometida por Heitor Imperador sobre João Felipe"
+    },
+    {
+      "tempo": "27:23",
+      "tipo": "Defesa",
+      "time": "MADUREIRA E.C",
+      "jogador": "Miguel",
+      "descricao": "Defesaça do goleiro Miguel em chute de Luca Telles"
+    },
+    {
+      "tempo": "27:36",
+      "tipo": "Defesa",
+      "time": "MADUREIRA E.C",
+      "jogador": "Miguel",
+      "descricao": "Defesa do goleiro Miguel em chute de Gui Alves, escanteio"
+    },
+    {
+      "tempo": "28:47",
+      "tipo": "Defesa",
+      "time": "MADUREIRA E.C",
+      "jogador": "Miguel",
+      "descricao": "Defesa do goleiro Miguel em chute de João Felipe"
+    },
+    {
+      "tempo": "29:47",
+      "tipo": "Falta",
+      "time": "BOLA DE OURO",
+      "jogador": "Bryan Madeira",
+      "descricao": "Falta cometida por Bryan Madeira sobre Bryan (Madureira)"
+    },
+    {
+      "tempo": "30:30",
+      "tipo": "Chute Perigoso",
+      "time": "MADUREIRA E.C",
+      "jogador": "Juan",
+      "descricao": "Cobrança de falta perigosa de Juan, bola para fora (arremesso de meta)"
+    },
+    {
+      "tempo": "32:33",
+      "tipo": "Falta",
+      "time": "MADUREIRA E.C",
+      "jogador": "Lipe",
+      "descricao": "Falta cometida por Lipe sobre João Felipe"
+    },
+    {
+      "tempo": "35:12",
+      "tipo": "Falta",
+      "time": "MADUREIRA E.C",
+      "jogador": "Be Alves",
+      "descricao": "Falta cometida por Be Alves sobre João Felipe na entrada da área"
+    },
+    {
+      "tempo": "35:43",
+      "tipo": "Defesa",
+      "time": "MADUREIRA E.C",
+      "jogador": "Miguel",
+      "descricao": "Defesa do goleiro Miguel em cobrança de falta de João Felipe"
+    },
+    {
+      "tempo": "36:42",
+      "tipo": "Defesa",
+      "time": "MADUREIRA E.C",
+      "jogador": "Miguel",
+      "descricao": "Defesaça do goleiro Miguel em chute de Bryan Madeira"
+    },
+    {
+      "tempo": "38:28",
+      "tipo": "Defesa",
+      "time": "MADUREIRA E.C",
+      "jogador": "Miguel",
+      "descricao": "Defesa do goleiro Miguel em chute de Bryan Madeira, escanteio"
+    },
+    {
+      "tempo": "43:20",
+      "tipo": "Defesa",
+      "time": "MADUREIRA E.C",
+      "jogador": "Miguel",
+      "descricao": "Defesa espetacular do goleiro Miguel em chute de Bryan Madeira"
+    }
+  ],
+  "escalacoes": {
+    "time_mandante": {
+      "nome": "MADUREIRA E.C",
+      "jogadores": [
+        "Miguel",
+        "Pietro",
+        "Theozinho",
+        "Cauê",
+        "Theo Guerreiro",
+        "Juan",
+        "Be Alves",
+        "Cebolinha",
+        "Marcelinho",
+        "Lipe",
+        "Bryan",
+        "Levi",
+        "Heitor Imperador"
+      ]
+    },
+    "time_visitante": {
+      "nome": "BOLA DE OURO",
+      "jogadores": [
+        "Mateus Saulo",
+        "12 (nome não confirmado)",
+        "Bryan Madeira",
+        "Amadeu",
+        "Mateus",
+        "Sabiá",
+        "Davi",
+        "Gui Alves",
+        "Luca Telles",
+        "Rodolfinho",
+        "João Felipe",
+        "Heitor"
+      ]
+    }
+  }
+}

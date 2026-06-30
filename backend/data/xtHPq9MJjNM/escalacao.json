@@ -1,0 +1,34 @@
+{
+  "escalacoes": {
+    "time_mandante": {
+      "nome": "MARÃ T.C",
+      "jogadores": [
+        "Mateus Assunção",
+        "Mateus Silva",
+        "Oliver o Raio",
+        "Matias",
+        "Segovinha",
+        "Guilherme Maia",
+        "Isaac",
+        "Guilherme Moraes",
+        "Henrique"
+      ]
+    },
+    "time_visitante": {
+      "nome": "AROUCA BARRA SUB",
+      "jogadores": [
+        "Bento",
+        "Pedro",
+        "Tomás",
+        "Té",
+        "José",
+        "Joaquim",
+        "Josué",
+        "Lucas",
+        "Gabi",
+        "Losa"
+      ]
+    }
+  },
+  "fim_escalacao_segundos": 318.7
+}

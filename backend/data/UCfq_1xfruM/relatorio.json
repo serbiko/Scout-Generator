@@ -1,0 +1,114 @@
+{
+  "resultado_final": "Madureira E.C. 3 x 3 Bradesco",
+  "cronologia": {
+    "inicio_primeiro_tempo": "17:38",
+    "fim_primeiro_tempo": "43:30",
+    "inicio_segundo_tempo": "52:58",
+    "fim_segundo_tempo": "76:54"
+  },
+  "gols": [
+    {
+      "tempo": "22:32",
+      "jogador": "Bernardo",
+      "time": "Madureira E.C.",
+      "placar_momento": "1 x 0"
+    },
+    {
+      "tempo": "34:04",
+      "jogador": "Rabelo",
+      "time": "Bradesco",
+      "placar_momento": "1 x 1"
+    },
+    {
+      "tempo": "36:04",
+      "jogador": "Gustavo (Pé de Chumbo)",
+      "time": "Bradesco",
+      "placar_momento": "1 x 2"
+    },
+    {
+      "tempo": "60:28",
+      "jogador": "Alei",
+      "time": "Madureira E.C.",
+      "placar_momento": "2 x 2"
+    },
+    {
+      "tempo": "64:43",
+      "jogador": "Cavalo",
+      "time": "Bradesco",
+      "placar_momento": "2 x 3"
+    },
+    {
+      "tempo": "74:07",
+      "jogador": "Enzo",
+      "time": "Madureira E.C.",
+      "placar_momento": "3 x 3"
+    }
+  ],
+  "eventos_importantes": [
+    {
+      "tempo": "18:27",
+      "tipo": "Pênalti",
+      "descricao": "Penalidade máxima para a equipe do Madureira E.C."
+    },
+    {
+      "tempo": "31:43",
+      "tipo": "Chute Perigoso",
+      "descricao": "Finalização perigosa do Bradesco, defendida pelo goleiro Gustavo."
+    },
+    {
+      "tempo": "32:09",
+      "tipo": "Defesa",
+      "descricao": "Grande defesa do goleiro Gustavo (Madureira E.C.) em chute do Bradesco."
+    },
+    {
+      "tempo": "33:37",
+      "tipo": "Pênalti",
+      "descricao": "Penalidade máxima para a equipe do Bradesco."
+    },
+    {
+      "tempo": "41:58",
+      "tipo": "Chute Perigoso",
+      "descricao": "Cobrança de falta do Madureira E.C. explode na barreira."
+    },
+    {
+      "tempo": "53:44",
+      "tipo": "Chute Perigoso",
+      "descricao": "Finalização do Bradesco para fora."
+    },
+    {
+      "tempo": "54:07",
+      "tipo": "Chute Perigoso",
+      "descricao": "Chute perigoso do Madureira E.C., bola travada e sai pela linha de fundo."
+    },
+    {
+      "tempo": "57:01",
+      "tipo": "Defesa",
+      "descricao": "Defesa do goleiro Gustavo (Madureira E.C.) em batida forte do Bradesco."
+    },
+    {
+      "tempo": "60:50",
+      "tipo": "Falta",
+      "descricao": "Falta perigosa a favor do Bradesco na entrada da área."
+    },
+    {
+      "tempo": "61:19",
+      "tipo": "Falta",
+      "descricao": "Cobrança de falta do Bradesco, bola alçada na área."
+    },
+    {
+      "tempo": "66:09",
+      "tipo": "Defesa",
+      "descricao": "Defesa do goleiro Carvalho (Bradesco) em chute rasteiro do Madureira E.C."
+    },
+    {
+      "tempo": "75:42",
+      "tipo": "Chute Perigoso",
+      "descricao": "Contra-ataque do Madureira E.C., finalização de Gustavo para fora."
+    },
+    {
+      "tempo": "76:20",
+      "tipo": "Chute Perigoso",
+      "descricao": "Finalização de João Pedro (Bradesco) desviada, sai em contra-ataque."
+    }
+  ]
+}

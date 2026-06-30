@@ -1,0 +1,195 @@
+{
+  "resultado_final": "AROUCA 2 x 2 TIJUCANO SUB",
+  "cronologia": {
+    "inicio_primeiro_tempo": "10:01",
+    "fim_primeiro_tempo": "27:10",
+    "inicio_segundo_tempo": "33:15",
+    "fim_segundo_tempo": "53:21",
+    "houve_prorrogacao": false,
+    "inicio_primeira_prorrogacao": "",
+    "fim_primeira_prorrogacao": "",
+    "inicio_segunda_prorrogacao": "",
+    "fim_segunda_prorrogacao": ""
+  },
+  "estatisticas": {
+    "time_mandante": {
+      "gols": 2,
+      "finalizacoes": 5,
+      "defesas": 1,
+      "bolas_na_trave": 1,
+      "faltas": 3,
+      "penaltis": 1,
+      "cartoes_amarelos": 0,
+      "cartoes_vermelhos": 0
+    },
+    "time_visitante": {
+      "gols": 2,
+      "finalizacoes": 3,
+      "defesas": 1,
+      "bolas_na_trave": 0,
+      "faltas": 3,
+      "penaltis": 0,
+      "cartoes_amarelos": 0,
+      "cartoes_vermelhos": 0
+    }
+  },
+  "gols": [
+    {
+      "tempo": "10:12",
+      "jogador": "Mauricinho",
+      "time": "TIJUCANO SUB",
+      "placar_momento": "0 x 1"
+    },
+    {
+      "tempo": "11:43",
+      "jogador": "Bento",
+      "time": "TIJUCANO SUB",
+      "placar_momento": "0 x 2"
+    },
+    {
+      "tempo": "14:26",
+      "jogador": "José Coutinho",
+      "time": "AROUCA",
+      "placar_momento": "1 x 2"
+    },
+    {
+      "tempo": "35:18",
+      "jogador": "Josué Souza",
+      "time": "AROUCA",
+      "placar_momento": "2 x 2"
+    }
+  ],
+  "eventos_importantes": [
+    {
+      "tempo": "11:30",
+      "tipo": "Chute Perigoso",
+      "time": "TIJUCANO SUB",
+      "jogador": "Não identificado",
+      "descricao": "Chute de Beto (não identificado) que explodiu na marcação e sobrou para Bento marcar o gol"
+    },
+    {
+      "tempo": "15:24",
+      "tipo": "Defesa",
+      "time": "AROUCA",
+      "jogador": "Não identificado",
+      "descricao": "Goleiro do Arouca defendeu finalização de Mateus Marques"
+    },
+    {
+      "tempo": "15:42",
+      "tipo": "Falta",
+      "time": "TIJUCANO SUB",
+      "jogador": "Bento",
+      "descricao": "Falta de Bento em cima de Thomás"
+    },
+    {
+      "tempo": "17:10",
+      "tipo": "Defesa",
+      "time": "AROUCA",
+      "jogador": "Não identificado",
+      "descricao": "Goleiro do Arouca fez linda defesa em chute de Bento"
+    },
+    {
+      "tempo": "34:19",
+      "tipo": "Falta",
+      "time": "AROUCA",
+      "jogador": "Matteo Marques",
+      "descricao": "Falta de Matteo Marques em cima de Bento"
+    },
+    {
+      "tempo": "35:07",
+      "tipo": "Falta",
+      "time": "TIJUCANO SUB",
+      "jogador": "Não identificado",
+      "descricao": "Falta de jogador do Tijucano em cima de Thomás (vantagem não concretizada)"
+    },
+    {
+      "tempo": "35:58",
+      "tipo": "Falta",
+      "time": "AROUCA",
+      "jogador": "Não identificado",
+      "descricao": "Falta de jogador do Arouca originando cobrança de falta para o Tijucano"
+    },
+    {
+      "tempo": "38:27",
+      "tipo": "Falta",
+      "time": "TIJUCANO SUB",
+      "jogador": "Mauricinho",
+      "descricao": "Falta cometida por Mauricinho"
+    },
+    {
+      "tempo": "39:42",
+      "tipo": "Chute Perigoso",
+      "time": "AROUCA",
+      "jogador": "José Coutinho",
+      "descricao": "José Coutinho quase complementou para o gol, bola passou raspando"
+    },
+    {
+      "tempo": "41:02",
+      "tipo": "Defesa",
+      "time": "TIJUCANO SUB",
+      "jogador": "Não identificado",
+      "descricao": "Goleiro do Tijucano defendeu chute de José Coutinho"
+    },
+    {
+      "tempo": "44:22",
+      "tipo": "Pênalti",
+      "time": "AROUCA",
+      "jogador": "José Coutinho",
+      "descricao": "Cobrança de pênalti de José Coutinho"
+    },
+    {
+      "tempo": "44:22",
+      "tipo": "Bola na Trave",
+      "time": "AROUCA",
+      "jogador": "José Coutinho",
+      "descricao": "Pênalti de José Coutinho explodiu na trave e saiu"
+    },
+    {
+      "tempo": "44:54",
+      "tipo": "Chute Perigoso",
+      "time": "AROUCA",
+      "jogador": "Thomás",
+      "descricao": "Chute de Thomás desviado em José Coutinho, quase gol"
+    },
+    {
+      "tempo": "46:01",
+      "tipo": "Falta",
+      "time": "AROUCA",
+      "jogador": "Não identificado",
+      "descricao": "Falta de jogador do Arouca em cima de Mauricinho"
+    },
+    {
+      "tempo": "50:25",
+      "tipo": "Chute Perigoso",
+      "time": "AROUCA",
+      "jogador": "Matteo Krilov",
+      "descricao": "Chute de Matteo Krilov (Russo) bloqueado por Mauricinho"
+    }
+  ],
+  "escalacoes": {
+    "time_mandante": {
+      "nome": "AROUCA",
+      "jogadores": [
+        "Matteo Krilov (Russo)",
+        "Rafael",
+        "Matteo Marques",
+        "Thomás",
+        "José Coutinho",
+        "Joaquim",
+        "Gabriel Losa",
+        "Josué Souza",
+        "Vittorio Vegetti"
+      ]
+    },
+    "time_visitante": {
+      "nome": "TIJUCANO SUB",
+      "jogadores": [
+        "Mauricinho",
+        "Bento",
+        "Vicente",
+        "Miguel Bastos",
+        "Marquinhos"
+      ]
+    }
+  }
+}

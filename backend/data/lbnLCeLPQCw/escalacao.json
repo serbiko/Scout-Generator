@@ -1,0 +1,28 @@
+{
+  "escalacoes": {
+    "time_mandante": {
+      "nome": "AROUCA B.C",
+      "jogadores": [
+        "Bento",
+        "Sadeira",
+        "Luca Gabriel",
+        "Vitória Verhete"
+      ]
+    },
+    "time_visitante": {
+      "nome": "MARÃ T.C",
+      "jogadores": [
+        "Mateus",
+        "Euso",
+        "Oliveira Raio",
+        "Matias",
+        "Tel Seu Boavia",
+        "Isaac",
+        "Irerme",
+        "Felipe Freitas",
+        "Fernando"
+      ]
+    }
+  },
+  "fim_escalacao_segundos": 343.0
+}

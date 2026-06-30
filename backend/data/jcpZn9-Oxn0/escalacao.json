@@ -1,0 +1,31 @@
+{
+  "escalacoes": {
+    "time_mandante": {
+      "nome": "AROUCA BARRA CLUBE",
+      "jogadores": [
+        "Mateus Kilov (Russo)",
+        "Rafael",
+        "Mateu Marques",
+        "Tomás",
+        "José Coutinho",
+        "Joaquim",
+        "Gabriel",
+        "Josué Souza",
+        "Vitório Ver"
+      ]
+    },
+    "time_visitante": {
+      "nome": "MARÃ T.C",
+      "jogadores": [
+        "Felipe",
+        "Oliver",
+        "Matias",
+        "Té",
+        "Isaac",
+        "G Morais",
+        "Henrique"
+      ]
+    }
+  },
+  "fim_escalacao_segundos": 543.6
+}

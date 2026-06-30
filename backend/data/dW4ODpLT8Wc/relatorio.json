@@ -1,0 +1,87 @@
+{
+  "resultado_final": "AROUCA 4 x 0 FERROVIÁRIO",
+  "cronologia": {
+    "inicio_primeiro_tempo": "03:00",
+    "fim_primeiro_tempo": "19:16",
+    "inicio_segundo_tempo": "21:52",
+    "fim_segundo_tempo": "37:28",
+    "houve_prorrogacao": false,
+    "inicio_primeira_prorrogacao": "",
+    "fim_primeira_prorrogacao": "",
+    "inicio_segunda_prorrogacao": "",
+    "fim_segunda_prorrogacao": ""
+  },
+  "gols": [
+    {
+      "tempo": "04:00",
+      "jogador": "Arthur",
+      "time": "AROUCA",
+      "placar_momento": "1 x 0"
+    },
+    {
+      "tempo": "07:22",
+      "jogador": "David Bruno",
+      "time": "AROUCA",
+      "placar_momento": "2 x 0"
+    },
+    {
+      "tempo": "15:33",
+      "jogador": "Tel",
+      "time": "AROUCA",
+      "placar_momento": "3 x 0"
+    },
+    {
+      "tempo": "34:10",
+      "jogador": "Pedro",
+      "time": "AROUCA",
+      "placar_momento": "4 x 0"
+    }
+  ],
+  "eventos_importantes": [
+    {
+      "tempo": "06:19",
+      "tipo": "Defesa",
+      "descricao": "Goleiro Eitor (Ferroviário) defende chute de David Bruno (Arouca)."
+    },
+    {
+      "tempo": "08:23",
+      "tipo": "Defesa",
+      "descricao": "Goleiro Enzo (Arouca) faz defesa difícil em chute forte."
+    },
+    {
+      "tempo": "14:33",
+      "tipo": "Defesa",
+      "descricao": "Goleiro Enzo (Arouca) defende chute de Arthur (Ferroviário)."
+    },
+    {
+      "tempo": "17:37",
+      "tipo": "Chute Perigoso",
+      "descricao": "Calebe (Ferroviário) chuta na trave."
+    },
+    {
+      "tempo": "23:00",
+      "tipo": "Defesa",
+      "descricao": "Goleiro Eitor Silva (Ferroviário) defende chute de David Bruno (Arouca)."
+    },
+    {
+      "tempo": "27:52",
+      "tipo": "Defesa",
+      "descricao": "Goleiro do Ferroviário faz defesa em finalização de Arthur (Arouca)."
+    },
+    {
+      "tempo": "32:57",
+      "tipo": "Chute Perigoso",
+      "descricao": "João (Ferroviário) finaliza e bola bate na trave."
+    },
+    {
+      "tempo": "33:15",
+      "tipo": "Defesa",
+      "descricao": "Goleiro Eitor Silva (Ferroviário) defende chute de David Bruno (Arouca)."
+    },
+    {
+      "tempo": "36:02",
+      "tipo": "Defesa",
+      "descricao": "Goleiro Enzo (Arouca) faz grande defesa em chute de Arthur (Ferroviário)."
+    }
+  ]
+}

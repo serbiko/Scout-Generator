@@ -1,8 +1,8 @@
 # Segredos
 backend/.env
 
-# Dados gerados (capas, áudios, transcrições, relatórios)
-backend/data/
+# As análises de exemplo (backend/data/) são versionadas; apenas os áudios
+# (.mp3, grandes e regeneráveis) ficam de fora — ver regra *.mp3 abaixo.
 
 # Python
 __pycache__/
@@ -14,5 +14,5 @@ venv/
 frontend/node_modules/
 frontend/dist/
 
-# Arquivos antigos gerados na raiz
+# Áudios baixados (grandes e regeneráveis), inclusive os de backend/data/
 *.mp3

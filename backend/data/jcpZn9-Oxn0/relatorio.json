@@ -1,0 +1,250 @@
+{
+  "resultado_final": "AROUCA BARRA CLUBE 4 x 3 MARÃ T.C",
+  "cronologia": {
+    "inicio_primeiro_tempo": "12:35",
+    "fim_primeiro_tempo": "32:43",
+    "inicio_segundo_tempo": "38:57",
+    "fim_segundo_tempo": "63:52",
+    "houve_prorrogacao": false,
+    "inicio_primeira_prorrogacao": "",
+    "fim_primeira_prorrogacao": "",
+    "inicio_segunda_prorrogacao": "",
+    "fim_segunda_prorrogacao": ""
+  },
+  "estatisticas": {
+    "time_mandante": {
+      "gols": 4,
+      "finalizacoes": 8,
+      "defesas": 5,
+      "bolas_na_trave": 1,
+      "faltas": 2,
+      "penaltis": 0,
+      "cartoes_amarelos": 0,
+      "cartoes_vermelhos": 0
+    },
+    "time_visitante": {
+      "gols": 3,
+      "finalizacoes": 9,
+      "defesas": 3,
+      "bolas_na_trave": 1,
+      "faltas": 2,
+      "penaltis": 0,
+      "cartoes_amarelos": 0,
+      "cartoes_vermelhos": 0
+    }
+  },
+  "gols": [
+    {
+      "tempo": "24:19",
+      "jogador": "José Coutinho",
+      "time": "AROUCA BARRA CLUBE",
+      "placar_momento": "1 x 0"
+    },
+    {
+      "tempo": "27:08",
+      "jogador": "Isaac",
+      "time": "MARÃ T.C",
+      "placar_momento": "1 x 1"
+    },
+    {
+      "tempo": "27:59",
+      "jogador": "Matteo Marques",
+      "time": "AROUCA BARRA CLUBE",
+      "placar_momento": "2 x 1"
+    },
+    {
+      "tempo": "53:58",
+      "jogador": "Felipe",
+      "time": "MARÃ T.C",
+      "placar_momento": "2 x 2"
+    },
+    {
+      "tempo": "57:17",
+      "jogador": "José Coutinho",
+      "time": "AROUCA BARRA CLUBE",
+      "placar_momento": "3 x 2"
+    },
+    {
+      "tempo": "60:01",
+      "jogador": "Henrique",
+      "time": "MARÃ T.C",
+      "placar_momento": "3 x 3"
+    },
+    {
+      "tempo": "61:38",
+      "jogador": "Josué Souza",
+      "time": "AROUCA BARRA CLUBE",
+      "placar_momento": "4 x 3"
+    }
+  ],
+  "eventos_importantes": [
+    {
+      "tempo": "13:00",
+      "tipo": "Defesa",
+      "time": "AROUCA BARRA CLUBE",
+      "jogador": "Matteo Krilov",
+      "descricao": "Defesa do goleiro Russo em chute de Oliver (Marã)"
+    },
+    {
+      "tempo": "20:46",
+      "tipo": "Bola na Trave",
+      "time": "MARÃ T.C",
+      "jogador": "Isaac",
+      "descricao": "Chute de Isaac que passou tirando tinta da trave"
+    },
+    {
+      "tempo": "23:02",
+      "tipo": "Defesa",
+      "time": "AROUCA BARRA CLUBE",
+      "jogador": "Matteo Krilov",
+      "descricao": "Defesa do goleiro Russo em chute de Isaac (Marã) cara a cara"
+    },
+    {
+      "tempo": "24:19",
+      "tipo": "Gol",
+      "time": "AROUCA BARRA CLUBE",
+      "jogador": "José Coutinho",
+      "descricao": "Gol de José Coutinho em contra-ataque, abre placar 1-0"
+    },
+    {
+      "tempo": "27:08",
+      "tipo": "Gol",
+      "time": "MARÃ T.C",
+      "jogador": "Isaac",
+      "descricao": "Gol de Isaac em contra-ataque, empata 1-1"
+    },
+    {
+      "tempo": "27:59",
+      "tipo": "Gol",
+      "time": "AROUCA BARRA CLUBE",
+      "jogador": "Matteo Marques",
+      "descricao": "Gol de Matteo Marques, chute desviado no goleiro Felipe, 2-1"
+    },
+    {
+      "tempo": "31:22",
+      "tipo": "Defesa",
+      "time": "MARÃ T.C",
+      "jogador": "Felipe",
+      "descricao": "Defesa do goleiro Felipe em chute de Thomás (Arouca)"
+    },
+    {
+      "tempo": "40:59",
+      "tipo": "Defesa",
+      "time": "MARÃ T.C",
+      "jogador": "Henrique",
+      "descricao": "Defesa do goleiro Henrique (Marã) em chute de Thomás (Arouca)"
+    },
+    {
+      "tempo": "41:45",
+      "tipo": "Falta",
+      "time": "AROUCA BARRA CLUBE",
+      "jogador": "Gabriel Losa",
+      "descricao": "Falta cometida por Gabriel Losa (Arouca) sobre jogador do Marã"
+    },
+    {
+      "tempo": "43:05",
+      "tipo": "Falta",
+      "time": "MARÃ T.C",
+      "jogador": "Felipe",
+      "descricao": "Falta cometida por Felipe (Marã) sobre Thomás (Arouca)"
+    },
+    {
+      "tempo": "43:35",
+      "tipo": "Defesa",
+      "time": "AROUCA BARRA CLUBE",
+      "jogador": "Josué Souza",
+      "descricao": "Defesa do goleiro Josué em chute de Felipe (Marã) após cobrança de falta"
+    },
+    {
+      "tempo": "44:02",
+      "tipo": "Defesa",
+      "time": "AROUCA BARRA CLUBE",
+      "jogador": "Josué Souza",
+      "descricao": "Defesa do goleiro Josué em finalização do Marã"
+    },
+    {
+      "tempo": "44:55",
+      "tipo": "Defesa",
+      "time": "AROUCA BARRA CLUBE",
+      "jogador": "Josué Souza",
+      "descricao": "Defesa do goleiro Josué em chute do Marã"
+    },
+    {
+      "tempo": "47:20",
+      "tipo": "Defesa",
+      "time": "MARÃ T.C",
+      "jogador": "Felipe",
+      "descricao": "Defesa do goleiro Felipe em chute de Thomás (Arouca)"
+    },
+    {
+      "tempo": "51:35",
+      "tipo": "Falta",
+      "time": "MARÃ T.C",
+      "jogador": "Felipe",
+      "descricao": "Falta cometida por Felipe (Marã) sobre Matteo Marques (Arouca)"
+    },
+    {
+      "tempo": "53:58",
+      "tipo": "Gol",
+      "time": "MARÃ T.C",
+      "jogador": "Felipe",
+      "descricao": "Gol de Felipe roubando bola e chutando cara a cara, empata 2-2"
+    },
+    {
+      "tempo": "57:17",
+      "tipo": "Gol",
+      "time": "AROUCA BARRA CLUBE",
+      "jogador": "José Coutinho",
+      "descricao": "Golaço de José Coutinho, terceiro gol do Arouca, 3-2"
+    },
+    {
+      "tempo": "60:01",
+      "tipo": "Gol",
+      "time": "MARÃ T.C",
+      "jogador": "Henrique",
+      "descricao": "Gol de Henrique, iguala placar 3-3"
+    },
+    {
+      "tempo": "60:36",
+      "tipo": "Bola na Trave",
+      "time": "AROUCA BARRA CLUBE",
+      "jogador": "Não identificado",
+      "descricao": "Chute do Arouca que explodiu no travessão com Oliver no gol"
+    },
+    {
+      "tempo": "61:38",
+      "tipo": "Gol",
+      "time": "AROUCA BARRA CLUBE",
+      "jogador": "Josué Souza",
+      "descricao": "Gol de Josué Souza em cobrança de tiro de canto, 4-3 final"
+    }
+  ],
+  "escalacoes": {
+    "time_mandante": {
+      "nome": "AROUCA BARRA CLUBE",
+      "jogadores": [
+        "Matteo Krilov (Russo)",
+        "Rafael",
+        "Matteo Marques",
+        "Thomás",
+        "José Coutinho",
+        "Joaquim",
+        "Gabriel Losa",
+        "Josué Souza",
+        "Vittorio Vegetti"
+      ]
+    },
+    "time_visitante": {
+      "nome": "MARÃ T.C",
+      "jogadores": [
+        "Felipe",
+        "Oliver",
+        "Matias",
+        "Theo",
+        "Isaac",
+        "Gui Morais",
+        "Henrique"
+      ]
+    }
+  }
+}

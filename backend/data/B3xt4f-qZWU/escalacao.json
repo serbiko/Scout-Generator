@@ -1,0 +1,13 @@
+{
+  "escalacoes": {
+    "time_mandante": {
+      "nome": "AROUCA",
+      "jogadores": []
+    },
+    "time_visitante": {
+      "nome": "TIJUCANO SUB",
+      "jogadores": []
+    }
+  },
+  "fim_escalacao_segundos": 0.0
+}

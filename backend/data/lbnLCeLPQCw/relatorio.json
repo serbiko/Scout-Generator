@@ -1,0 +1,180 @@
+{
+  "resultado_final": "AROUCA B.C 7 x 5 MARÃ T.C",
+  "cronologia": {
+    "inicio_primeiro_tempo": "05:43",
+    "fim_primeiro_tempo": "32:06",
+    "inicio_segundo_tempo": "37:53",
+    "fim_segundo_tempo": "63:03",
+    "houve_prorrogacao": false,
+    "inicio_primeira_prorrogacao": "",
+    "fim_primeira_prorrogacao": "",
+    "inicio_segunda_prorrogacao": "",
+    "fim_segunda_prorrogacao": ""
+  },
+  "gols": [
+    {
+      "tempo": "07:18",
+      "jogador": "Mateo Marques",
+      "time": "AROUCA B.C",
+      "placar_momento": "1 x 0"
+    },
+    {
+      "tempo": "10:33",
+      "jogador": "Jojo",
+      "time": "AROUCA B.C",
+      "placar_momento": "2 x 0"
+    },
+    {
+      "tempo": "16:39",
+      "jogador": "Felipe Freitas",
+      "time": "MARÃ T.C",
+      "placar_momento": "2 x 1"
+    },
+    {
+      "tempo": "18:26",
+      "jogador": "Jojo",
+      "time": "AROUCA B.C",
+      "placar_momento": "3 x 1"
+    },
+    {
+      "tempo": "23:12",
+      "jogador": "Guilherme",
+      "time": "MARÃ T.C",
+      "placar_momento": "3 x 2"
+    },
+    {
+      "tempo": "29:33",
+      "jogador": "Mateo Marques",
+      "time": "AROUCA B.C",
+      "placar_momento": "4 x 2"
+    },
+    {
+      "tempo": "31:45",
+      "jogador": "Jojo",
+      "time": "AROUCA B.C",
+      "placar_momento": "5 x 2"
+    },
+    {
+      "tempo": "46:09",
+      "jogador": "Oliveira Raio",
+      "time": "MARÃ T.C",
+      "placar_momento": "5 x 3"
+    },
+    {
+      "tempo": "49:36",
+      "jogador": "Valentin",
+      "time": "AROUCA B.C",
+      "placar_momento": "6 x 3"
+    },
+    {
+      "tempo": "51:16",
+      "jogador": "Guilherme",
+      "time": "MARÃ T.C",
+      "placar_momento": "6 x 4"
+    },
+    {
+      "tempo": "53:54",
+      "jogador": "Jojo",
+      "time": "AROUCA B.C",
+      "placar_momento": "7 x 4"
+    },
+    {
+      "tempo": "59:29",
+      "jogador": "Não identificado",
+      "time": "MARÃ T.C",
+      "placar_momento": "7 x 5"
+    }
+  ],
+  "eventos_importantes": [
+    {
+      "tempo": "05:51",
+      "tipo": "Chute Perigoso",
+      "descricao": "Chute de Mateu (Marã) para fora."
+    },
+    {
+      "tempo": "06:17",
+      "tipo": "Falta",
+      "descricao": "Falta sofrida por Mateu (Arouca) na entrada da área."
+    },
+    {
+      "tempo": "06:37",
+      "tipo": "Chute Perigoso",
+      "descricao": "Cobrança de falta de Mateu (Marã) defendida ou para fora."
+    },
+    {
+      "tempo": "08:18",
+      "tipo": "Chute Perigoso",
+      "descricao": "Finalização de Mateo (Arouca) na trave."
+    },
+    {
+      "tempo": "08:29",
+      "tipo": "Defesa",
+      "descricao": "Defesa do goleiro Mateus (Marã) em chute de Felipe Freitas."
+    },
+    {
+      "tempo": "09:13",
+      "tipo": "Chute Perigoso",
+      "descricao": "Chute forte de Oliveira Raio (Marã) que ganha lateral."
+    },
+    {
+      "tempo": "09:39",
+      "tipo": "Defesa",
+      "descricao": "Defesa do goleiro Bento (Arouca) em chute de Guilherme."
+    },
+    {
+      "tempo": "10:11",
+      "tipo": "Falta",
+      "descricao": "Falta cometida por Zé Coutinho (Arouca) no contra-ataque."
+    },
+    {
+      "tempo": "14:04",
+      "tipo": "Chute Perigoso",
+      "descricao": "Cobrança de falta de Netinho (Arouca) para fora."
+    },
+    {
+      "tempo": "16:17",
+      "tipo": "Chute Perigoso",
+      "descricao": "Chute de Guilherme (Marã) defendido ou para fora."
+    },
+    {
+      "tempo": "17:42",
+      "tipo": "Chute Perigoso",
+      "descricao": "Finalização de Fernando (Marã) para fora."
+    },
+    {
+      "tempo": "20:41",
+      "tipo": "Falta",
+      "descricao": "Falta de Zé Coutinho (Arouca) frontal, cobrança de Guilherme (Marã)."
+    },
+    {
+      "tempo": "22:51",
+      "tipo": "Defesa",
+      "descricao": "Duas defesas seguidas do goleiro Mateus (Marã) em finalizações de Jojo e Lucas."
+    },
+    {
+      "tempo": "26:25",
+      "tipo": "Falta",
+      "descricao": "Quinta falta da equipe do Arouca, tiro livre de 10 metros para Marã."
+    },
+    {
+      "tempo": "31:24",
+      "tipo": "Pênalti",
+      "descricao": "Pênalti convertido por Jojo (Arouca), seu terceiro gol na partida."
+    },
+    {
+      "tempo": "45:35",
+      "tipo": "Defesa",
+      "descricao": "Defesa do goleiro Bento (Arouca) em chute de Guilherme (Marã)."
+    },
+    {
+      "tempo": "46:30",
+      "tipo": "Pênalti",
+      "descricao": "Pênalti cobrado por Mateo Marques (Arouca) defendido pelo goleiro Matias (Marã)."
+    },
+    {
+      "tempo": "61:54",
+      "tipo": "Defesa",
+      "descricao": "Defesa sensacional do goleiro Matias (Marã) em chute de Luca (Arouca) nos segundos finais."
+    }
+  ]
+}

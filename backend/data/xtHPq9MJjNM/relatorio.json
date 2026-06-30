@@ -1,0 +1,119 @@
+{
+  "resultado_final": "MARÃ T.C 3 x 3 AROUCA BARRA SUB - 6",
+  "cronologia": {
+    "inicio_primeiro_tempo": "10:05",
+    "fim_primeiro_tempo": "35:22",
+    "inicio_segundo_tempo": "40:48",
+    "fim_segundo_tempo": "59:44",
+    "houve_prorrogacao": true,
+    "inicio_primeira_prorrogacao": "63:47",
+    "fim_primeira_prorrogacao": "68:55",
+    "inicio_segunda_prorrogacao": "69:08",
+    "fim_segunda_prorrogacao": "76:24"
+  },
+  "gols": [
+    {
+      "tempo": "18:40",
+      "jogador": "Guimorais",
+      "time": "MARÃ T.C",
+      "placar_momento": "1 x 0"
+    },
+    {
+      "tempo": "20:50",
+      "jogador": "Guimorais",
+      "time": "MARÃ T.C",
+      "placar_momento": "2 x 0"
+    },
+    {
+      "tempo": "28:23",
+      "jogador": "José",
+      "time": "AROUCA BARRA SUB - 6",
+      "placar_momento": "2 x 1"
+    },
+    {
+      "tempo": "43:03",
+      "jogador": "Guimorais",
+      "time": "MARÃ T.C",
+      "placar_momento": "3 x 1"
+    },
+    {
+      "tempo": "43:39",
+      "jogador": "Não identificado",
+      "time": "AROUCA BARRA SUB - 6",
+      "placar_momento": "3 x 2"
+    },
+    {
+      "tempo": "59:41",
+      "jogador": "Não identificado",
+      "time": "AROUCA BARRA SUB - 6",
+      "placar_momento": "3 x 3"
+    }
+  ],
+  "eventos_importantes": [
+    {
+      "tempo": "16:51",
+      "tipo": "Falta",
+      "descricao": "Primeira falta do jogo, em Mateus, a favor do Marão."
+    },
+    {
+      "tempo": "17:54",
+      "tipo": "Falta",
+      "descricao": "Toque de mão, falta a favor do Arouca."
+    },
+    {
+      "tempo": "25:30",
+      "tipo": "Defesa",
+      "descricao": "Defesa do goleiro Mateus da Sução em chute perigoso."
+    },
+    {
+      "tempo": "25:56",
+      "tipo": "Chute Perigoso",
+      "descricao": "Chute no travessão, quase gol do Marão."
+    },
+    {
+      "tempo": "33:42",
+      "tipo": "Chute Perigoso",
+      "descricao": "Batida na trave do goleiro do Arouca."
+    },
+    {
+      "tempo": "39:06",
+      "tipo": "Defesa",
+      "descricao": "Defesa milagrosa do goleiro Neto (Arouca) em contra-ataque."
+    },
+    {
+      "tempo": "43:39",
+      "tipo": "Chute Perigoso",
+      "descricao": "Gol do Arouca diminuindo para 3x2 (não identificado)."
+    },
+    {
+      "tempo": "59:41",
+      "tipo": "Chute Perigoso",
+      "descricao": "Gol de empate do Arouca nos segundos finais (não identificado)."
+    },
+    {
+      "tempo": "63:47",
+      "tipo": "Falta",
+      "descricao": "Início da prorrogação (primeiro tempo extra)."
+    },
+    {
+      "tempo": "68:55",
+      "tipo": "Falta",
+      "descricao": "Fim do primeiro tempo da prorrogação."
+    },
+    {
+      "tempo": "69:08",
+      "tipo": "Falta",
+      "descricao": "Início do segundo tempo da prorrogação."
+    },
+    {
+      "tempo": "76:24",
+      "tipo": "Pênalti",
+      "descricao": "Início da disputa de pênaltis."
+    },
+    {
+      "tempo": "76:41",
+      "tipo": "Pênalti",
+      "descricao": "Marão campeão após pênaltis."
+    }
+  ]
+}

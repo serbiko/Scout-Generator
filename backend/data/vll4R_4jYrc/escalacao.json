@@ -1,0 +1,40 @@
+{
+  "escalacoes": {
+    "time_mandante": {
+      "nome": "MADUREIRA E.C",
+      "jogadores": [
+        "23 Miguel",
+        "22 Pietro",
+        "11 Tuzinho",
+        "8 Cauê",
+        "5 Té Guerreiro",
+        "9 Juan",
+        "6 Balves",
+        "10 Cebolinha",
+        "14 Marcelinho",
+        "15 Lipe",
+        "13 Brian",
+        "12 Levi",
+        "2 Heitor Imperador"
+      ]
+    },
+    "time_visitante": {
+      "nome": "BOLA DE OURO",
+      "jogadores": [
+        "1 Mateus Saulo",
+        "12 (nome não confirmado)",
+        "16 Brian Madeira",
+        "19 Amadeu",
+        "26 Mateus",
+        "27 Sabiá",
+        "17 Davi",
+        "23 Gui Alves",
+        "25 Luca Teles",
+        "28 Rodolfinho",
+        "23 João Felipe",
+        "14 Eitor"
+      ]
+    }
+  },
+  "fim_escalacao_segundos": 344.5
+}
