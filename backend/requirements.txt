@@ -1,0 +1,22 @@
+# Dependências do backend (FastAPI + pipeline de transcrição/análise).
+# Instale com:  pip install -r requirements.txt
+#
+# Observações:
+# - faster-whisper usa o motor CTranslate2. Para rodar na GPU é necessário ter
+#   CUDA 12 e cuDNN 9 instalados. SEM GPU o sistema cai automaticamente para a
+#   CPU (ver system_check.py).
+# - ffmpeg NÃO é instalado via pip: é um programa do sistema exigido pelo yt-dlp
+#   para extrair o áudio em mp3. Garanta que esteja no PATH
+#   (ex.: winget install Gyan.FFmpeg).
+
+faster-whisper==1.2.1
+yt-dlp==2026.6.9
+openai==2.41.1
+
+# Backend web
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-dotenv==1.0.1
+
+# Detecção de hardware (RAM/CPU). Opcional, mas recomendado.
+psutil==6.1.1

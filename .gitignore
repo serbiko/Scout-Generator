@@ -1,0 +1,18 @@
+# Segredos
+backend/.env
+
+# Dados gerados (capas, áudios, transcrições, relatórios)
+backend/data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# Arquivos antigos gerados na raiz
+*.mp3
